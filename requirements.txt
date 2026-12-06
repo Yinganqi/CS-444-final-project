@@ -1,0 +1,10 @@
+# torch / torchvision / numpy: use the versions preinstalled on Kaggle (recorded in every result file)
+timm==1.0.31
+medmnist==3.0.2
+imagecorruptions==1.1.2
+scikit-image==0.26.0
+scikit-learn>=1.3
+pyyaml==6.0.3
+pytest>=8
+nbformat>=5.9
+matplotlib>=3.7

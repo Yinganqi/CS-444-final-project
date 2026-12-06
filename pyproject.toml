@@ -1,0 +1,11 @@
+[project]
+name = "maeproj"
+version = "0.1.0"
+description = "MAE on small, domain-shifted datasets (CS 444 project)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["maeproj"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
